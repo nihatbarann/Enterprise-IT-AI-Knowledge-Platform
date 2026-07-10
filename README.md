@@ -232,7 +232,7 @@ Before installation, ensure you have:
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-account>/Enterprise-IT-AI-Knowledge-Platform.git
+git clone https://github.com/nihatbarann/Enterprise-IT-AI-Knowledge-Platform.git
 ```
 
 Navigate into the project:
