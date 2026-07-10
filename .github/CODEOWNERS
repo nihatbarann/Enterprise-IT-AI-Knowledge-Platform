@@ -1,0 +1,4 @@
+* @repository-maintainers
+/.claude/skills/ @skill-maintainers
+/knowledge/ @knowledge-maintainers
+/docs/ @documentation-maintainers

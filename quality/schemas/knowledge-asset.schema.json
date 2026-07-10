@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enterprise IT AI Knowledge Asset Metadata",
+  "type": "object",
+  "required": [
+    "asset_id",
+    "title",
+    "domain",
+    "asset_type",
+    "status",
+    "last_reviewed",
+    "version_scope",
+    "official_sources",
+    "related_skills"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string",
+      "minLength": 5
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 2
+    },
+    "asset_type": {
+      "enum": [
+        "incident",
+        "playbook",
+        "pattern",
+        "decision",
+        "migration",
+        "lab",
+        "lesson",
+        "reference"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "stable",
+        "deprecated"
+      ]
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date"
+    },
+    "version_scope": {
+      "type": "string",
+      "minLength": 2
+    },
+    "official_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 0
+    },
+    "related_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "review_due": {
+      "type": "string",
+      "format": "date"
+    },
+    "risk_level": {
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

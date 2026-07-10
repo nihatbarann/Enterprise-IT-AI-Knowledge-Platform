@@ -1,0 +1,27 @@
+required_skill_files:
+  - SKILL.md
+recommended_skill_files:
+  - IDENTITY.md
+  - THINKING.md
+  - ARCHITECTURE.md
+  - TROUBLESHOOTING.md
+  - PROFESSOR.md
+  - BEST_PRACTICES.md
+  - PLAYBOOKS.md
+  - LABS.md
+  - ROADMAP.md
+  - OFFICIAL_SOURCES.md
+
+forbidden_phrases:
+  - "guaranteed to solve every problem"
+  - "always 100% correct"
+  - "all certifications"
+  - "continuously monitors every website"
+
+high_risk_terms:
+  - "rm -rf"
+  - "format disk"
+  - "delete cluster"
+  - "disable firewall"
+  - "disable selinux"
+  - "Global Administrator"

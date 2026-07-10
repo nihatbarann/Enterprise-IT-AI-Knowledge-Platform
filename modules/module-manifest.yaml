@@ -1,0 +1,61 @@
+schema_version: 1
+modules:
+  - id: linux
+    status: phase2-included
+    domains: [administration, systemd, networking, storage, security, performance]
+  - id: microsoft-enterprise
+    status: phase2-included
+    domains: [windows-server, active-directory, m365, entra-id, intune, defender]
+  - id: networking
+    status: phase2-included
+    domains: [tcp-ip, dns, routing, switching, vpn, load-balancing, packet-analysis]
+  - id: virtualization-storage
+    status: phase2-included
+    domains: [vmware, hyper-v, kvm, proxmox, san, nas, ceph, backup]
+  - id: git-platforms
+    status: phase3-included
+    domains: [git, github, gitlab, branching, code-review, actions, pipelines]
+  - id: containers
+    status: phase3-included
+    domains: [oci, docker, containerd, buildkit, registry, security]
+  - id: kubernetes
+    status: phase3-included
+    domains: [architecture, workloads, networking, storage, security, operations]
+  - id: devops-platform
+    status: phase3-included
+    domains: [ci-cd, gitops, platform-engineering, developer-experience]
+  - id: infrastructure-as-code
+    status: phase4-included
+    domains: [terraform, opentofu, ansible, policy-as-code]
+  - id: cloud
+    status: phase4-included
+    domains: [azure, aws, gcp, hybrid, landing-zones, finops]
+  - id: security
+    status: phase4-included
+    domains: [zero-trust, iam, soc, siem, incident-response, supply-chain]
+  - id: observability-sre
+    status: phase4-included
+    domains: [opentelemetry, prometheus, grafana, logging, tracing, reliability]
+  - id: ai-for-it
+    status: phase4-included
+    domains: [llm, rag, agents, mcp, aiops, governance, evaluation, local-ai]
+
+  - id: platform-engineering-gitops
+    status: phase3-included
+    domains: [internal-developer-platforms, golden-paths, backstage, gitops, argocd, flux, policy-as-code]
+
+  - id: azure-cloud
+    status: phase4-included
+    domains: [azure, cloud]
+
+  - id: aws-cloud
+    status: phase4-included
+    domains: [aws, cloud]
+
+  - id: gcp-cloud
+    status: phase4-included
+    domains: [gcp, cloud]
+
+  - id: cloud-architecture-finops
+    status: phase4-included
+    domains: [cloud, architecture, finops]

@@ -1,0 +1,21 @@
+# Microsoft Playbook Catalog
+
+- User cannot sign in
+- MFA failure
+- Conditional Access block
+- Entra Connect synchronization failure
+- AD replication failure
+- Domain controller DNS issue
+- GPO not applying
+- Account lockout
+- Exchange Online mail delivery failure
+- Mail quarantined or classified as spam
+- Outlook profile or autodiscover issue
+- Teams sign-in or meeting issue
+- Intune enrollment failure
+- Device noncompliant
+- Defender alert triage
+- Certificate auto-enrollment failure
+- Windows update deployment failure
+- File server or DFS issue
+- Hybrid identity outage

@@ -1,0 +1,22 @@
+# Virtualization Playbook Catalog
+
+- VM will not power on
+- VM is slow
+- Host disconnected
+- Cluster degraded
+- Datastore inaccessible
+- Snapshot consolidation failure
+- Live migration failure
+- HA restart failure
+- Backup failure
+- Replication lag
+- Virtual switch or uplink issue
+- Guest tools failure
+- Time drift
+- Storage latency
+- CPU contention
+- Memory pressure
+- Management plane unavailable
+- Quorum issue
+- Capacity exhaustion
+- Hypervisor upgrade failure

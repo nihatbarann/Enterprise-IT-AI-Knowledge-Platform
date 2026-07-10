@@ -1,0 +1,22 @@
+# Network Playbook Catalog
+
+- Host has no connectivity
+- DNS failure
+- DHCP failure
+- VLAN mismatch
+- Routing loop or black hole
+- BGP session down
+- OSPF adjacency failure
+- VPN tunnel down
+- Firewall rule issue
+- NAT failure
+- Load balancer health failure
+- High latency
+- Packet loss
+- MTU or fragmentation issue
+- Asymmetric routing
+- Duplicate IP
+- Broadcast storm
+- Interface errors
+- Wireless reachability issue
+- Cloud-to-on-prem connectivity failure

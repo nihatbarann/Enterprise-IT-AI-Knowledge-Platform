@@ -1,0 +1,25 @@
+name: Knowledge freshness report
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate freshness report
+        run: python scripts/check_freshness.py | tee freshness-report.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: knowledge-freshness-report
+          path: freshness-report.txt

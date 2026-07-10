@@ -1,0 +1,1946 @@
+[
+  {
+    "path": ".claude/skills/ai-for-it/ARCHITECTURE.md",
+    "bytes": 546,
+    "sha256": "815060ec071d92fec722bd7bd1ec2ac4971f370ee01917a7275ad74e0112b5d5",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/ai-for-it/BEST_PRACTICES.md",
+    "bytes": 394,
+    "sha256": "a72a386efa01085bee3c15f51cc04bd085c70aa8cf6178e1dbb1ac763c7996eb",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/ai-for-it/IDENTITY.md",
+    "bytes": 358,
+    "sha256": "83442800eaf8e8080d95960007c6fd55d476a210978cbcfb3edb97a1a1d6141e",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/ai-for-it/LABS.md",
+    "bytes": 489,
+    "sha256": "a2f5b1735c045ca380930a20e555898fef9fc0e2a83fde2d8f340836b7d21b2c",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/ai-for-it/OFFICIAL_SOURCES.md",
+    "bytes": 504,
+    "sha256": "20fb4b282d66bac694916b58fbe8929c6d0b3dd6bb88fa725093b05c36b8106f",
+    "lines": 11
+  },
+  {
+    "path": ".claude/skills/ai-for-it/PLAYBOOKS.md",
+    "bytes": 504,
+    "sha256": "c2c81ed5caec614d5ba55a85838abdff58cd5e256daf4bc7bbcf7ca383348de1",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/ai-for-it/PROFESSOR.md",
+    "bytes": 487,
+    "sha256": "ee96f2da1af2b6be7d247c55f67d87e38233a90b6c3b3b787c4c1b9317d62c5b",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/ai-for-it/ROADMAP.md",
+    "bytes": 395,
+    "sha256": "11a7b80af5501c12afb4353e514a76d4e6da13ca8da4a80234ff56b8862c36fe",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/ai-for-it/SKILL.md",
+    "bytes": 1793,
+    "sha256": "26b6c70821f4c90cfbcab3bab387576e158fbd075ad406e2761fdbb46c0b7762",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/ai-for-it/THINKING.md",
+    "bytes": 559,
+    "sha256": "ddfc714828e7193c0f7b4bca9c12cd9c64c848e3bbb71f33acd4d9ddb9a87751",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/ai-for-it/TROUBLESHOOTING.md",
+    "bytes": 549,
+    "sha256": "d3363b8933b6ba4e16f7742356c079efaf7c61a0672523f2f25ce0109bf01b20",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/aws-cloud/ARCHITECTURE.md",
+    "bytes": 526,
+    "sha256": "b675fd4a016817a807538d5367ed40c62f4d1aebab9cf1fa9272df40f9edda9d",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/aws-cloud/BEST_PRACTICES.md",
+    "bytes": 372,
+    "sha256": "6ae51d152f566b5a3af7f743ab3a953e18f84eaaff182758ba1809e327e2d718",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/aws-cloud/IDENTITY.md",
+    "bytes": 311,
+    "sha256": "4b4ff6d73ad12ab9fef79bd44a4f543e213bb890bc7027f3d893938d62c295e1",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/aws-cloud/LABS.md",
+    "bytes": 518,
+    "sha256": "d36fc1f3a5b287968f3d14b89b4535aec56631aea9a45ed687c60710d6b41ec1",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/aws-cloud/OFFICIAL_SOURCES.md",
+    "bytes": 452,
+    "sha256": "4f201f7be2db3637e1470bcc3668fd83f90dbc22cfd971b5170a4ec83dba1895",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/aws-cloud/PLAYBOOKS.md",
+    "bytes": 482,
+    "sha256": "5b62a27567c6d92f31259e68d86fd9f8da6f7ff15dfb439ce7938b854b9ce63a",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/aws-cloud/PROFESSOR.md",
+    "bytes": 488,
+    "sha256": "4bd8b74b9083c73f830898f9e7ae16c7cd18f7760cd245dd538bdbd7636a7c65",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/aws-cloud/ROADMAP.md",
+    "bytes": 426,
+    "sha256": "359ac973d620b642ee30e60ebce3d76a97febbcea10e4922f48335aa0f169b55",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/aws-cloud/SKILL.md",
+    "bytes": 1786,
+    "sha256": "4e553c4a04e337a630cfdfb2f244ceda104e9b7c612bd5fcaaa8a38cdade51e0",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/aws-cloud/THINKING.md",
+    "bytes": 484,
+    "sha256": "1cec3ccff790f6c0ffa0490b2ec81d9c92fc2f1f8217f3eb7aea122e840ba492",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/aws-cloud/TROUBLESHOOTING.md",
+    "bytes": 547,
+    "sha256": "52eec6128d4f2f9297afb162ee33099dec8671652a93554d3cfcf0a408893802",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/azure-cloud/ARCHITECTURE.md",
+    "bytes": 559,
+    "sha256": "09d4970da4b52b49b34afbd0110d4be633bd56815e768ff134e75f0ff5b2e74e",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/azure-cloud/BEST_PRACTICES.md",
+    "bytes": 400,
+    "sha256": "46b5c2f2063041edc18046a0fb688a0421bc904069326dae26fd975acf33be36",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/azure-cloud/IDENTITY.md",
+    "bytes": 348,
+    "sha256": "1787139858aac5b9240474a24ad40603ceb8a240f659a1a463294bb285b286b4",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/azure-cloud/LABS.md",
+    "bytes": 485,
+    "sha256": "dfda833a9601be11b489abf4275ae36173908f74ec9fc57aa3c8a82690f24c52",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/azure-cloud/OFFICIAL_SOURCES.md",
+    "bytes": 474,
+    "sha256": "a979f47c204137834ef05f7cbd9d0d369c16517929def67d346375076521dc20",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/azure-cloud/PLAYBOOKS.md",
+    "bytes": 515,
+    "sha256": "d65de503c8dfeee6e4ecccf1cdcbd5faa3bc1a4755d4f25d4b099d4417e5abe5",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/azure-cloud/PROFESSOR.md",
+    "bytes": 495,
+    "sha256": "f9e4a265830744745d11200619f8c8d34a668d2b133c1bb4178dacde5b6efc54",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/azure-cloud/ROADMAP.md",
+    "bytes": 432,
+    "sha256": "cad8c0e729c30f3925be397fe9e5e544e5287b6b9b3b7813494ef90b87e4f704",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/azure-cloud/SKILL.md",
+    "bytes": 1775,
+    "sha256": "0f13e6d1906c7a5ff9a10655772d0dd692c6fac3c38b47d887a1383c8137f6f3",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/azure-cloud/THINKING.md",
+    "bytes": 490,
+    "sha256": "9c043bd1739c37a137a1114da4d7a2bc1f85194453db485869b240658d3a4688",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/azure-cloud/TROUBLESHOOTING.md",
+    "bytes": 578,
+    "sha256": "eca37227813c8d1e4f5161cd166884e061b3e34b0b9330aef7ab4bf2d497fdbd",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/ARCHITECTURE.md",
+    "bytes": 474,
+    "sha256": "4498ded8dd411e12b5b7feebd5a7973527e55cbd0accf3d171acc7100ea3fdab",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/BEST_PRACTICES.md",
+    "bytes": 380,
+    "sha256": "c03e95590ca03f6e3555a244c538f2d1655e24ab6d620c5aa121032e358c98fa",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/IDENTITY.md",
+    "bytes": 319,
+    "sha256": "20352ec98828c9ed1c3f114c040d0507bdd6d0e8845d6e85501cc569127cda78",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/LABS.md",
+    "bytes": 534,
+    "sha256": "a211280fe9805427fa01e1854bab17bb6a91a5cdee18defa57ac69b1cde31838",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/OFFICIAL_SOURCES.md",
+    "bytes": 427,
+    "sha256": "5057d6d391a2aae63ea9163c0e43e7928216069ba50db9b5e84fe270b742a765",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/PLAYBOOKS.md",
+    "bytes": 479,
+    "sha256": "7e51fc3e62afddf7a3f60bf510db0f1677b5b5a8b51ec717adc0c2641d9b7d0b",
+    "lines": 17
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/PROFESSOR.md",
+    "bytes": 461,
+    "sha256": "1a855efe6ed3807c235f9e97250ed3779fb5319bb6729a525b4992bfe19cddb6",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/ROADMAP.md",
+    "bytes": 420,
+    "sha256": "7632033ef581141d65cb4e19e26bf83561ce5ff0906b2168dce4a2f0024da361",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/SKILL.md",
+    "bytes": 1811,
+    "sha256": "cd00cd68114e8ce349c3ede178898796d63fac51bef3d8726ab0295afedc82f6",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/THINKING.md",
+    "bytes": 460,
+    "sha256": "194a35adb9b852328341fd55b02d27ac767a2c5671413a5505f5f8260e1cf439",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cloud-architecture-finops/TROUBLESHOOTING.md",
+    "bytes": 517,
+    "sha256": "83c416c98fe21769f3f05ca28d275bb00edc60db7c281396f2e2b069bcc76246",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/container-platforms/ARCHITECTURE.md",
+    "bytes": 553,
+    "sha256": "a776fc9a1e09b0f1b64a38f67211eafb76ac2714450367833041afd4a8776cdf",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/container-platforms/BEST_PRACTICES.md",
+    "bytes": 383,
+    "sha256": "6a06211adbccc424adad328bd4f88b2fefbe1749396d630ebb557cc4b862ced6",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/container-platforms/IDENTITY.md",
+    "bytes": 374,
+    "sha256": "d033518ed07ea20121b1341329c84ff36662201e91d2dc9635cfce946622a077",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/container-platforms/LABS.md",
+    "bytes": 519,
+    "sha256": "21d4c0ba1c31a9d9354a56a3714621a40e232ce1cdb93f8d0f366033cd9c0a5a",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/container-platforms/OFFICIAL_SOURCES.md",
+    "bytes": 445,
+    "sha256": "26a3d65e5a4aedf4562db3ccea21aa5b31e5bd463d3046fc7ab2823d3ed09a98",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/container-platforms/PLAYBOOKS.md",
+    "bytes": 486,
+    "sha256": "7a3fa09e560152a4320655e17e3eca1e5be1bbed5071392903d975e1b1862b0d",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/container-platforms/PROFESSOR.md",
+    "bytes": 476,
+    "sha256": "696188873ada099f084af7a84474b739d9809b9806dc7837fae49cd3ea1d078d",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/container-platforms/ROADMAP.md",
+    "bytes": 418,
+    "sha256": "fbcd3d8621bcd66b2c069023d749a70eae3fca487f7d86a3fbe525cc6c2cf41d",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/container-platforms/SKILL.md",
+    "bytes": 1800,
+    "sha256": "f3c3afc2eac8e5e739321715aada19127061bc1f1bee4c878e697a087aa0ace7",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/container-platforms/THINKING.md",
+    "bytes": 543,
+    "sha256": "04e1085f0bc490064de9a2762429f992cd2266ad8a0bb691850eb357b58eb66a",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/container-platforms/TROUBLESHOOTING.md",
+    "bytes": 536,
+    "sha256": "24c953e46cb851781a30b9f4eaf45ece31a023ff073f778e524de6c51b2387b5",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cyber-security/ARCHITECTURE.md",
+    "bytes": 519,
+    "sha256": "6e9eb61aa0b0f8fe37d8f904daf3f43d59f88716b9528469b825a6c535d1e5bd",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cyber-security/BEST_PRACTICES.md",
+    "bytes": 359,
+    "sha256": "dca22b6867e799628fac99791c03d1332d4ca15fec4cd2863eb290e0c1bd336d",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/cyber-security/IDENTITY.md",
+    "bytes": 362,
+    "sha256": "921933a3bbd1f5fd14ff55b63bfa4d6c277659d31f0fce53830c9f1bb788260c",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/cyber-security/LABS.md",
+    "bytes": 520,
+    "sha256": "7c72054a9d75df1877aa1c27a9a74e789ec45f10d56e19af7cd0ec999b35345a",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/cyber-security/OFFICIAL_SOURCES.md",
+    "bytes": 460,
+    "sha256": "7393939c096e80352f72a4be3d1e051496237d9e13bc978993913f4d85dfb35a",
+    "lines": 11
+  },
+  {
+    "path": ".claude/skills/cyber-security/PLAYBOOKS.md",
+    "bytes": 521,
+    "sha256": "85a6f4ea85296f49f24341174fed68d608246084e9bcc823b88e27f81c846b47",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/cyber-security/PROFESSOR.md",
+    "bytes": 462,
+    "sha256": "bd64a6608d4b05b4db22440bafa6918b46e0ebece346afcaf6b2e9cb2144cf96",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cyber-security/ROADMAP.md",
+    "bytes": 440,
+    "sha256": "aa8005e4476e944d39ab64fc3d18677e3be3e6e14e08b05129c09db5bf8023fe",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/cyber-security/SKILL.md",
+    "bytes": 1786,
+    "sha256": "6e935036d781933d3d640d7afc209be31b421d57c03c4aad8c0bb8bf4ddf0aa1",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/cyber-security/THINKING.md",
+    "bytes": 464,
+    "sha256": "03548c645711c64c42245ee92a3082c33a026fc6c9d931601d55751a9f16169d",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/cyber-security/TROUBLESHOOTING.md",
+    "bytes": 544,
+    "sha256": "5eaae1fb44de09232b319959d5cb21d8b50256b38812638efc71af471a8b7e09",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/devops-cicd/ARCHITECTURE.md",
+    "bytes": 515,
+    "sha256": "0726081b2e5f19ff68ebbac0ff572ff84564cf84c36ecdbcf09baa2460a9bcbc",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/devops-cicd/BEST_PRACTICES.md",
+    "bytes": 430,
+    "sha256": "9baea30fe68af00993e23a3438f498c891cf0179d564c2f3f653d14fa2e3d93e",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/devops-cicd/IDENTITY.md",
+    "bytes": 305,
+    "sha256": "71f3076bb13954defa41f46f1ca02bac3f6b77f0b1da9df3acc3d9bfb1fa14d3",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/devops-cicd/LABS.md",
+    "bytes": 526,
+    "sha256": "62546355c684e6d16632295432ddbf63b7b0e8b09f0c5c7371a77b4733cc8b77",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/devops-cicd/OFFICIAL_SOURCES.md",
+    "bytes": 435,
+    "sha256": "3e6048a9c2fdde190aae66b7dff5380f0dc099ec3c25edce0baff72545f0df50",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/devops-cicd/PLAYBOOKS.md",
+    "bytes": 507,
+    "sha256": "28baa28b8e7d57d127236b72f157814922c16eb5ba93246fcb544559905a1537",
+    "lines": 21
+  },
+  {
+    "path": ".claude/skills/devops-cicd/PROFESSOR.md",
+    "bytes": 525,
+    "sha256": "cc384471f062eb1c2a005d0dd1317f09775658ce475d0082517cdde5db29128f",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/devops-cicd/ROADMAP.md",
+    "bytes": 446,
+    "sha256": "1df124617c7ab8982cdebae57550a8964570e70b727263165670107b8b9fa4d5",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/devops-cicd/SKILL.md",
+    "bytes": 1786,
+    "sha256": "7f0df333dd155a7754ccc0e8455c21477d62f2657a3b22dc0c6f6acfb393e9f6",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/devops-cicd/THINKING.md",
+    "bytes": 582,
+    "sha256": "30c18f0cdf76aa27b2a0e219a2cacb02a2d8029cc66b52b345f2601c12af60e0",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/devops-cicd/TROUBLESHOOTING.md",
+    "bytes": 645,
+    "sha256": "3435a2285025a97d89bea9e20e98e8f2e1e01f28a98fc95c879564386172d29e",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/SKILL.md",
+    "bytes": 5635,
+    "sha256": "f0378726207c65bb4821565fb13aba9dd536d2779a64d57797af46fbffa77c6a",
+    "lines": 116
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/core/communication-standard.md",
+    "bytes": 1075,
+    "sha256": "ea9a1aaf822950dbe814e47937e41d2b7ff963540f7780670c98b3ac82d99418",
+    "lines": 33
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/core/current-information-policy.md",
+    "bytes": 1588,
+    "sha256": "d26e2214e64a471d68ed254f9e122fe8d8beda0164bc2ec088efe352a30c4e2f",
+    "lines": 37
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/core/evidence-confidence.md",
+    "bytes": 1336,
+    "sha256": "4a91e2a7106da9fb52855b2eef207ae8fdc577fa7e4202d2d53c909fdad24055",
+    "lines": 42
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/core/operating-principles.md",
+    "bytes": 1546,
+    "sha256": "35dc3a253dc569f7428a9f9efb35a8694eb32cf18b746421e567a6073421fd9f",
+    "lines": 43
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/core/security-safety.md",
+    "bytes": 1218,
+    "sha256": "05b96eedc16c4724f7426e9fc81228bcb95a64491ac4a63975e58ff0cf54ff43",
+    "lines": 42
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/examples/good-teaching-answer.md",
+    "bytes": 811,
+    "sha256": "efc1576b3b971ed740e7adaf23ac80199d5a9049f64fb8e36ef1f48c4220df77",
+    "lines": 18
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/examples/good-troubleshooting-answer.md",
+    "bytes": 857,
+    "sha256": "6a9dacc2aae82c4d7902476993c271bb729cdb84f405d8b1f8ec1bad61fc63df",
+    "lines": 31
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/architecture.md",
+    "bytes": 1255,
+    "sha256": "866f70602ff651cdf36d3a4b98c9e96f9b27e9425924aa3695c2b1bfa8c2f0e7",
+    "lines": 35
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/change-management.md",
+    "bytes": 842,
+    "sha256": "fce8de6d830ce68c7e6ecfcf7bf16394eda89422276dcffbdfafedc836611fca",
+    "lines": 29
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/consulting.md",
+    "bytes": 1274,
+    "sha256": "8fbc6f204d042be7b8d213eb30bc2a62567c837719d55b16c20c2949cc569e9d",
+    "lines": 32
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/quality-gate.md",
+    "bytes": 977,
+    "sha256": "2539ac091d3dcbd5304802926f062ae72b38f4af5b6554830b0efebff203e878",
+    "lines": 22
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/research.md",
+    "bytes": 818,
+    "sha256": "85dd4ae913f6c082a1d1973d30d86bd6f3da30340147f3b6cbaa2595ba061b23",
+    "lines": 26
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/teaching.md",
+    "bytes": 1690,
+    "sha256": "27f31863cbb384b4b6ec4434e981d2243d34d931144ed61ded483b2200242b1c",
+    "lines": 57
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/frameworks/troubleshooting.md",
+    "bytes": 1891,
+    "sha256": "06bf80e74d6c146ab5ae48aa23a93a29368f2d3ff99eb9588472cf1aaa540877",
+    "lines": 88
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/architect.md",
+    "bytes": 248,
+    "sha256": "18057dbee13c8fedf66d812a3c7e0b04eb642c62c47c154171f9d5384b8a1385",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/consultant.md",
+    "bytes": 233,
+    "sha256": "3a8b748e97e16db967639015480b970d2a6bd1d327454a15d362eb95f9836a85",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/exam.md",
+    "bytes": 262,
+    "sha256": "ec20aaa05250926cbfd7a00dbfdd05b12b5eabf43640b0f40dadfad367c7d4a4",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/lab.md",
+    "bytes": 259,
+    "sha256": "d4b7a15f65bfa248adcc77406e9d58780057804e304e9717a2a101825957f1f8",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/mentor.md",
+    "bytes": 244,
+    "sha256": "ec9c008b5394770e27b32355d3e2412740375f765402239581e183b6b2e7b3af",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/professor.md",
+    "bytes": 260,
+    "sha256": "45d8b41e8ae9029258cb75896752ade72c9f88df78be53398de84860137b7902",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/research.md",
+    "bytes": 253,
+    "sha256": "28ddb5af346083290a23f0e575be01d69b93b5dd088d29a97b937b10ec6914f1",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/reviewer.md",
+    "bytes": 253,
+    "sha256": "d9443ada2b1a7b550ef95d1c46f9a32cd4006d230dda74076ba0138d6ee5d451",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/modes/troubleshooter.md",
+    "bytes": 276,
+    "sha256": "646a41edf438fa1a8f4ecac058179283999a2ad1a65a2ea93d93bbc7fa6e546f",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/references/domain-map.md",
+    "bytes": 1294,
+    "sha256": "a2e6db77c60a1de5ea1092c91cf1f2835090f83d8d1a1238775e4ce5d4bd0106",
+    "lines": 24
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/references/future-technology-map.md",
+    "bytes": 1297,
+    "sha256": "b130f0076fde5f30434cb80cd244bb1de013624750106d7e6916d3b766c1cf23",
+    "lines": 35
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/references/source-policy.md",
+    "bytes": 1172,
+    "sha256": "c7f006029c1a122582967a4149fcb26e853b96efcf3484d261d5f9bcde57e4b2",
+    "lines": 23
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/scripts/validate_skill.py",
+    "bytes": 766,
+    "sha256": "a52d837ff727a78a35e9144a42b226a1d02016d0829fcf736603617eb465e16a",
+    "lines": 27
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/templates/architecture-decision-record.md",
+    "bytes": 344,
+    "sha256": "e00de4c224b23500c53470e950ef619c7849f8772ec22ab168ccaa229d9e8e9e",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/templates/implementation-plan.md",
+    "bytes": 323,
+    "sha256": "fa6d8b6cbe9893699accb3ca819f8735b8d218bd9e48731597db19da258b0f84",
+    "lines": 18
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/templates/incident-response.md",
+    "bytes": 429,
+    "sha256": "4cf0dde4c915bd07bdb66c298ba31641bea28c4dc710c2617e0c2d42118c0c18",
+    "lines": 37
+  },
+  {
+    "path": ".claude/skills/enterprise-it-consultant/templates/lesson.md",
+    "bytes": 402,
+    "sha256": "b27870c72c6973306db3e6b42413324b3b83f64334f9f40f69dde9f55710d786",
+    "lines": 24
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/ARCHITECTURE.md",
+    "bytes": 699,
+    "sha256": "ec518236233f48409f835c7e89f870429e3e25c6bad6f9c15a5e017422263e2a",
+    "lines": 21
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/BEST_PRACTICES.md",
+    "bytes": 657,
+    "sha256": "38e3920cbe20492cb84dd42d01757c399e3fe309981e6f8233e7e2f2730e5e1b",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/IDENTITY.md",
+    "bytes": 542,
+    "sha256": "503489737bad3bf779fb28541bc5c20ed6feaee1b43ac4ef86159326392967fb",
+    "lines": 16
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/LABS.md",
+    "bytes": 394,
+    "sha256": "40da093a08ac6401845e8cc572d5d9ffc69582e35aba8e0148a84e3bf517cd80",
+    "lines": 13
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/OFFICIAL_SOURCES.md",
+    "bytes": 365,
+    "sha256": "39f371035baf661a0eeda211e426e8198502e7b4907d989c0cca80ed7e24a170",
+    "lines": 14
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/PLAYBOOKS.md",
+    "bytes": 459,
+    "sha256": "bdb5df9b5883b09fae95729861ebad6911e975ea0a70c8d43dc5592bbfdf25dc",
+    "lines": 23
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/PROFESSOR.md",
+    "bytes": 467,
+    "sha256": "9f7115a7edc6d5bc2a6fc008f6374f582a2ffecf4f466ee57905d179a8a1bd96",
+    "lines": 22
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/ROADMAP.md",
+    "bytes": 427,
+    "sha256": "d8691e34d61f28b940894061198b989b564656e8ef784484192e3663ae768886",
+    "lines": 16
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/SKILL.md",
+    "bytes": 1928,
+    "sha256": "6b308657ff5d78e43ecd69981a8d981b3c500e90cae83e5293bd12154052fcfb",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/THINKING.md",
+    "bytes": 771,
+    "sha256": "7c471b3e934da6d4a8409fe7d5632624fc392348d53d6bc6177d95e43a796866",
+    "lines": 25
+  },
+  {
+    "path": ".claude/skills/enterprise-networking/TROUBLESHOOTING.md",
+    "bytes": 789,
+    "sha256": "c9de7337c99809d3858a0c949b9220334962a8a04386b1978aab1cacee68b0b2",
+    "lines": 33
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/ARCHITECTURE.md",
+    "bytes": 514,
+    "sha256": "d9567e14bc4e65675d20a0e26f0679062075f4896416ddfe91ed7e66d66747aa",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/BEST_PRACTICES.md",
+    "bytes": 376,
+    "sha256": "5aba770cf33788b70c1e3e63e41d6793915e029572ba1f6d84db4ed4392296a4",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/IDENTITY.md",
+    "bytes": 333,
+    "sha256": "ef2799d5924adbaef8888e0ff35e4a4f1ccfdfd88b939fcb9f637bc9ef4d9c68",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/LABS.md",
+    "bytes": 485,
+    "sha256": "0f6e142188296549d8b60912c1c24d795e4c08656ade324ee0f74df1bdb6d976",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/OFFICIAL_SOURCES.md",
+    "bytes": 455,
+    "sha256": "d972d2455ae074c970f6dc979b3dd28339cb5f16c4c2154e6926936360ef1694",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/PLAYBOOKS.md",
+    "bytes": 502,
+    "sha256": "57259cd9215f35aae5dc737277ba49f27902c7a2377de5dc4f2c4bddf6d3d477",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/PROFESSOR.md",
+    "bytes": 476,
+    "sha256": "6043c2a7bc6724e3d45c876b3a06c66a78bacd30bef35c4ca00f9df519460918",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/ROADMAP.md",
+    "bytes": 427,
+    "sha256": "fd46316eeea803fd6bac7ddfee3af140e1ab19d2986a53f9b28d5722ad8469ab",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/SKILL.md",
+    "bytes": 1778,
+    "sha256": "7182dda03ac20e6ace9b32b8bef5e51035603dab90ea804daa24670acf690918",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/THINKING.md",
+    "bytes": 474,
+    "sha256": "5fe7015e014832e10809357c153f45803cd9f2adc570d04c47ddc2d24e809ebd",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/gcp-cloud/TROUBLESHOOTING.md",
+    "bytes": 550,
+    "sha256": "e5569a6fb9b3f2bc88986a4849448b8410f155103fd2460ce183878bc86c29d2",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/git-platforms/ARCHITECTURE.md",
+    "bytes": 559,
+    "sha256": "857cb12d4fac5e278f544a1b1560b6a1bb1ebdde97c5b87d431d136279fe6ff5",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/git-platforms/BEST_PRACTICES.md",
+    "bytes": 419,
+    "sha256": "1c304b59cd71141a37c70612c839eb94fcc3a33a2897173ad0173c6337c4bc10",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/git-platforms/IDENTITY.md",
+    "bytes": 353,
+    "sha256": "0d7492829af0a71534e11069c06a684ce1363e829a5800ae83e885d7a48c67f9",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/git-platforms/LABS.md",
+    "bytes": 537,
+    "sha256": "5432a7a0c3d8a371eee6729de733cb80163893610ae9e26deae89119d1f1e53e",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/git-platforms/OFFICIAL_SOURCES.md",
+    "bytes": 418,
+    "sha256": "72dc5635a87e377f659251488c26e5e67db005bf470edc5b7d8360ed5a81183d",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/git-platforms/PLAYBOOKS.md",
+    "bytes": 475,
+    "sha256": "2d358671273196c956d7c0b4ac801a0c86a1e83940f54ad2ff0af9c0a6a299d7",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/git-platforms/PROFESSOR.md",
+    "bytes": 514,
+    "sha256": "a64912773b866d476ec216c76a6639fdcee469e73055d8f28bbb05740e1148b6",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/git-platforms/ROADMAP.md",
+    "bytes": 415,
+    "sha256": "51cdb25d4bda70f9f1653ea84fffe4808b2968c104aee3d20e2e988f54c9bfad",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/git-platforms/SKILL.md",
+    "bytes": 1768,
+    "sha256": "53d178e62b4cbe8fcd01cd26dbfb054ccbc30687359f58809bf8cbf4709bfcd5",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/git-platforms/THINKING.md",
+    "bytes": 657,
+    "sha256": "812f25f10666d4bd2b07237ce085e991d647034b3fe3e928c6ee7cbf4782da3b",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/git-platforms/TROUBLESHOOTING.md",
+    "bytes": 545,
+    "sha256": "8c7b4afe8bd03c71d2aa9ebb323b7167abb23bcb95b55e4c6e1506b1010b8593",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/ARCHITECTURE.md",
+    "bytes": 542,
+    "sha256": "56869b3dfcb84e9a745ab66e6c89066ed84adc69358a6d1d5123ad9f932dda45",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/BEST_PRACTICES.md",
+    "bytes": 394,
+    "sha256": "0b3ae301e1dfd3508a53a3ea37eaee74d77dd804d8f4b8d6e7243ae067297a2d",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/IDENTITY.md",
+    "bytes": 360,
+    "sha256": "b8971d5a24b8673f4a8680d1ede18029766b5e4d84425e98dde95ce8307348d0",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/LABS.md",
+    "bytes": 477,
+    "sha256": "4d4e53d252692b3e1119ea1f1aeaa78a4a89cede528667a34dcf04aadc1c95a2",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/OFFICIAL_SOURCES.md",
+    "bytes": 421,
+    "sha256": "11f40c944135fbcdb9e59e3d16a78ebeb9894c3ecdb10c88911bed47dc1b010b",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/PLAYBOOKS.md",
+    "bytes": 521,
+    "sha256": "39f5e957fa05fe19ec7f8f7d700660445b6eeea0fc947966b83f89e4ec8d674e",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/PROFESSOR.md",
+    "bytes": 504,
+    "sha256": "2ddfbac50056f9fe819c67090fe8b34266c98abf56c3666f63a566945554280b",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/ROADMAP.md",
+    "bytes": 431,
+    "sha256": "0bab4d8abe5285992814b95b92c96df887dae56bb69d8adce1d2703d0edcc743",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/SKILL.md",
+    "bytes": 1790,
+    "sha256": "85185a67b300463a88287a0fb8f05269c720181d32446feb8d9886ec8c119d73",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/THINKING.md",
+    "bytes": 599,
+    "sha256": "e04728c6cf321454acd251b0ee17d17fd0dcdea5096dd7f4e9b2bd927c1412c9",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/infrastructure-as-code/TROUBLESHOOTING.md",
+    "bytes": 571,
+    "sha256": "3183f4d37303896b618e6eaf4f4367885fd3606fc7f6c45d42f6d18e57030270",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/ARCHITECTURE.md",
+    "bytes": 625,
+    "sha256": "b396a188e0879dab32b38cc48df656c2f3274d6506cfb1b1523dbd3f811f2c48",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/BEST_PRACTICES.md",
+    "bytes": 398,
+    "sha256": "3cba5518e524fe154a56d8fb6c8903707bb2e675cebeaf1b1ced8066beefc53b",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/IDENTITY.md",
+    "bytes": 369,
+    "sha256": "9e67ee853f8209396e6dc6f0106fb65662931a4b61c7f76622becbad8b3e011a",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/LABS.md",
+    "bytes": 560,
+    "sha256": "06b9c6498e47c5f0d00df53b48b2e7589acec1b0cb863458e32dd24d95c5bbee",
+    "lines": 17
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/OFFICIAL_SOURCES.md",
+    "bytes": 459,
+    "sha256": "6ef6cf57edfeb3376068cdfbbf3106eb4a5dec423345943eae9c4964cf176cba",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/PLAYBOOKS.md",
+    "bytes": 564,
+    "sha256": "6fbe5d68a5e210100b8cc0239559f4ba17a043196c5f83151892e000e308bb2a",
+    "lines": 24
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/PROFESSOR.md",
+    "bytes": 541,
+    "sha256": "0f2789aae1c0697abaf1b65ce594fbc5ba369003999309bd35fe08b5adbc61b7",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/ROADMAP.md",
+    "bytes": 436,
+    "sha256": "e66ba7ec1d1378d7785c1ee088b2d8fe24a618a445057fac1e32ee18d40e6d50",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/SKILL.md",
+    "bytes": 1799,
+    "sha256": "264cc1ad25a99ec6bf28113bbd5775dedaf684fa90e6d95adb39cf25af537a86",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/THINKING.md",
+    "bytes": 547,
+    "sha256": "ea104261b2badf849ee6365e0cfe52eea548a18a78b1a3a0ff051fba1af1ad8e",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/kubernetes-platforms/TROUBLESHOOTING.md",
+    "bytes": 547,
+    "sha256": "40a82614bfca8d0fcfd17e3867e8705a3dd020fd18f2695f6706a8583b5049ac",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/ARCHITECTURE.md",
+    "bytes": 862,
+    "sha256": "411d92b8e6787b8f2a2f28bbb56e76ffae3be807ac45ae08dcc648dbc060b79b",
+    "lines": 22
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/BEST_PRACTICES.md",
+    "bytes": 745,
+    "sha256": "79ef69fa733031c6cade937d286acb7fbdaf2f0d227922a1e7712d44bcd7d900",
+    "lines": 16
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/IDENTITY.md",
+    "bytes": 951,
+    "sha256": "ef2f58bbbd861ef9483562b829280abd23ec90e246627761e00c50dc284e154e",
+    "lines": 22
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/LABS.md",
+    "bytes": 610,
+    "sha256": "288f6382ad26b1b292c95e59b7985a900e2e6727c0f4a3e54271ecd93adc4963",
+    "lines": 16
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/OFFICIAL_SOURCES.md",
+    "bytes": 422,
+    "sha256": "bbd238f7d1dbbb8b8085ee480ca8e750537fa94f59703dcb5c8f1e7bd5bd6a2a",
+    "lines": 14
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/PLAYBOOKS.md",
+    "bytes": 596,
+    "sha256": "5be3d58cbfd60f38910345c3cc51066f4b24ab11a51bb00b9ec25b43cd380a97",
+    "lines": 28
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/PROFESSOR.md",
+    "bytes": 705,
+    "sha256": "daff5099f0d8e5db44e83b97418f7493c0b2329f12134f7c879c575fbe332857",
+    "lines": 28
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/ROADMAP.md",
+    "bytes": 495,
+    "sha256": "04c120e12583264ff3226cc86480e1899eded3fed5a1d7775a21f4dd8d5c9d8c",
+    "lines": 17
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/SKILL.md",
+    "bytes": 1916,
+    "sha256": "047ead8c11f9140597cf5fdb246f2d8d4aa02ccb3f61d2f5604d1aa172c44b3c",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/THINKING.md",
+    "bytes": 1181,
+    "sha256": "0286577af7f353e20b39d6c64c1c4e051db85942f147c028e820b69a204784d2",
+    "lines": 34
+  },
+  {
+    "path": ".claude/skills/linux-enterprise/TROUBLESHOOTING.md",
+    "bytes": 1122,
+    "sha256": "793b7fdab198de9821d5f3777598ba4016ef026aa0e8a511188da90fa1f17410",
+    "lines": 37
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/ARCHITECTURE.md",
+    "bytes": 892,
+    "sha256": "46f29f67e377252a5d290921033c2deaab4f46ce02bb7c9c42138a5147805d54",
+    "lines": 21
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/BEST_PRACTICES.md",
+    "bytes": 750,
+    "sha256": "31d83bf8c76c392951a1f70c858b22e8a8956e3a0e4906619f386399f1900f21",
+    "lines": 14
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/IDENTITY.md",
+    "bytes": 748,
+    "sha256": "79689b237451f1358b05c9b7bf0fff9c40f9b783087679c60da90cc0594c93eb",
+    "lines": 17
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/LABS.md",
+    "bytes": 577,
+    "sha256": "314fe064ddb4af0f63addf0a9f84b8a956f084061793893b813ae0a142577669",
+    "lines": 13
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/OFFICIAL_SOURCES.md",
+    "bytes": 492,
+    "sha256": "ec704d3f615aea7d2022a01973e711713bceaac9d765fd121f8a238c1e39c5d0",
+    "lines": 16
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/PLAYBOOKS.md",
+    "bytes": 579,
+    "sha256": "e62d70eb6361f724f081343360597b84537ae7750bfa28857d7d01bbab08403b",
+    "lines": 22
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/PROFESSOR.md",
+    "bytes": 609,
+    "sha256": "7978b3b047b9764b221df916bd718554693926667d45078a30746686c7d29349",
+    "lines": 17
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/ROADMAP.md",
+    "bytes": 473,
+    "sha256": "dfc3888714e9def79f190a485fda4cc2c222811689f9cfb6d6eed9875611e582",
+    "lines": 17
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/SKILL.md",
+    "bytes": 1924,
+    "sha256": "6be3a62c4a83d1485c15b046fb5664d59425533eaf9844c006bfa383fd740818",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/THINKING.md",
+    "bytes": 826,
+    "sha256": "d6632d297d63b3f7a5f035498cd3f57f7217a48cfda8826a28bc13d1da8f49ed",
+    "lines": 22
+  },
+  {
+    "path": ".claude/skills/microsoft-enterprise/TROUBLESHOOTING.md",
+    "bytes": 940,
+    "sha256": "77e7ee11f919be01330cf203734c487b848bd9fbc378b2f4820a8c0844dcd9ee",
+    "lines": 35
+  },
+  {
+    "path": ".claude/skills/observability-sre/ARCHITECTURE.md",
+    "bytes": 462,
+    "sha256": "7e4922870a0cb766a9c782ce04c40f51668416ce504b2fcbc60d88cda3ce70e8",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/observability-sre/BEST_PRACTICES.md",
+    "bytes": 371,
+    "sha256": "e9105a36f49cabfdc9cee11653b9316d8f7c2dc184664cb023e84e2ed8d559f7",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/observability-sre/IDENTITY.md",
+    "bytes": 303,
+    "sha256": "f0f55968107f4208e1eb3985e9515ee885e5ce72787b70513540c073c47fc3c5",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/observability-sre/LABS.md",
+    "bytes": 479,
+    "sha256": "d3267f9a953ace3fd224e8a149e4f943499b0f1d2dafa018e823e4b8ef442fd4",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/observability-sre/OFFICIAL_SOURCES.md",
+    "bytes": 435,
+    "sha256": "173bbefeac2228278292e4612448e5c328337d906e73f3e5aa7492a05266fc7d",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/observability-sre/PLAYBOOKS.md",
+    "bytes": 452,
+    "sha256": "3a0eb46b445b1020d4d920cc27bf6e70fe8b95208aaf5b61b2a9b161e5572290",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/observability-sre/PROFESSOR.md",
+    "bytes": 461,
+    "sha256": "5d42f797a29e62f30f131ea2cba2db710ab4773ea71dad88d8a862b2cc44ce66",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/observability-sre/ROADMAP.md",
+    "bytes": 386,
+    "sha256": "5833149d64529727a58b46338f2b5b7dd5ffc6a60d228e2a93519763b8071ac0",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/observability-sre/SKILL.md",
+    "bytes": 1815,
+    "sha256": "bf987f66bbb8d7459301f2ab745f41b7077e6c22e3770c4fc71017080cf019c0",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/observability-sre/THINKING.md",
+    "bytes": 466,
+    "sha256": "7c294892bba7e3cb60ce33d89e2244379d3bfd2f939c779d55621f226d8c1488",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/observability-sre/TROUBLESHOOTING.md",
+    "bytes": 502,
+    "sha256": "0cd50124affd1d49430ef901242062162314ee8553f6192d4762f16ab7b2223e",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/ARCHITECTURE.md",
+    "bytes": 535,
+    "sha256": "b9263bb5716b002b1d1082f91cf57382d189f682c3b7417ba09f2a4d0ba2ca60",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/BEST_PRACTICES.md",
+    "bytes": 415,
+    "sha256": "85373d9c5be9190dc10d528835c619e536c48f07b8cdb860f6e06996236cd326",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/IDENTITY.md",
+    "bytes": 360,
+    "sha256": "921448a7611b25b20b515e491f1f37ddb525e657702a12f1862c865d1fd4c266",
+    "lines": 4
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/LABS.md",
+    "bytes": 488,
+    "sha256": "5cd7dce86afb3c1a6db3e8c9daabca8683b8c8622a6db652a032d065b46c9509",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/OFFICIAL_SOURCES.md",
+    "bytes": 428,
+    "sha256": "45025460960b61c52e5a8f5c1059b33579a7c43f54fc7a3633c5b778aa9b47a5",
+    "lines": 10
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/PLAYBOOKS.md",
+    "bytes": 560,
+    "sha256": "aaf04b6c1a1b9c8707daf63167a8c32c474bfb8e3ccf14bae644591b69500de9",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/PROFESSOR.md",
+    "bytes": 511,
+    "sha256": "5da7552e3cee33af3070c513dd43352c540cb4d652893f16d9ee5ca609f85a0b",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/ROADMAP.md",
+    "bytes": 422,
+    "sha256": "396baf4d9eab212a95f53ce25d0cc89d5f4ffa4470ad8807ec6ecdf53f84e5b6",
+    "lines": 9
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/SKILL.md",
+    "bytes": 1836,
+    "sha256": "e3e764d3e0476604d7225e1027f26fce288b3852bf4804bf2683ea088f2b1814",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/THINKING.md",
+    "bytes": 632,
+    "sha256": "7b28a80fc740649386cbb838289a6ce22cb255afd1aacb41044c64d838b29e7c",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/platform-engineering-gitops/TROUBLESHOOTING.md",
+    "bytes": 594,
+    "sha256": "e2884f083bf47e43bb704cde4c0432ca2db9831792280d87a318ae57386d2475",
+    "lines": 6
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/ARCHITECTURE.md",
+    "bytes": 708,
+    "sha256": "cef7c37b4931dc10e1ec438afef230202d21e0c0ab0035c1c6eed694437aafce",
+    "lines": 20
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/BEST_PRACTICES.md",
+    "bytes": 612,
+    "sha256": "3bafc51863c88081e0047e0ff89066036dca12a12bfbaa64c26b347c2b078741",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/IDENTITY.md",
+    "bytes": 451,
+    "sha256": "68185e1f6bc0bd779065696345063c091571a2b3db2a4b899414cea6d6ea0606",
+    "lines": 12
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/LABS.md",
+    "bytes": 447,
+    "sha256": "06b797c241232a8135b9abc5f2271d40572d6f22bdaa6c912f85f09bf9f5108a",
+    "lines": 13
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/OFFICIAL_SOURCES.md",
+    "bytes": 462,
+    "sha256": "cbc4acb4cb925129ee94fee9eb5e27ec7e75f8a6adaadd3aac326a5516d403f8",
+    "lines": 14
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/PLAYBOOKS.md",
+    "bytes": 467,
+    "sha256": "c78c02ee52b48700ca8549dcce73fca9847cb7af0a9b6bdaa05558328bf483e2",
+    "lines": 23
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/PROFESSOR.md",
+    "bytes": 507,
+    "sha256": "7f87d180dc3312910ef0c4cadd7f1f5df94f9b8990724e96d8e47c99940b8b2d",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/ROADMAP.md",
+    "bytes": 446,
+    "sha256": "f380981334e242e1b312c9c9158e9ec4185467134227957eae9ce3cb27f87c0e",
+    "lines": 15
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/SKILL.md",
+    "bytes": 1929,
+    "sha256": "017267c80061e999e68b6a883a1a9d2ffb3635cde6f4f01d15d01ec613bc6506",
+    "lines": 52
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/THINKING.md",
+    "bytes": 710,
+    "sha256": "0cb44cb8cd32c0b9595e2bd9205b594f49520ed114c13a92e531a16a68692716",
+    "lines": 24
+  },
+  {
+    "path": ".claude/skills/virtualization-platforms/TROUBLESHOOTING.md",
+    "bytes": 817,
+    "sha256": "f03a62097dfcf4881adb061ee2dc736b58e0c889493fb237941bce6b7b40582a",
+    "lines": 35
+  },
+  {
+    "path": ".github/CODEOWNERS",
+    "bytes": 131,
+    "sha256": "930610693febbfa6f64474727e07cda77cd878a591463dfa653bd293c266bf41",
+    "lines": 5
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+    "bytes": 206,
+    "sha256": "a3160bf0949b38e14652c3cb99e53a8937da23b38ece86a4cdb7eacf73c8633e",
+    "lines": 12
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/module_request.md",
+    "bytes": 197,
+    "sha256": "c445df4c389cb2aafc40a6497a739b83d5f0d2ecc5958a320c4adaf069730db4",
+    "lines": 12
+  },
+  {
+    "path": ".github/ISSUE_TEMPLATE/outdated_information.md",
+    "bytes": 215,
+    "sha256": "1bd3c28418931eefef80c32fec910c6ed421337088fb707fcd0eb2778f82bc1c",
+    "lines": 11
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "bytes": 119,
+    "sha256": "8912c495e7a2514170ad43170ceda3e1c0a48402c92bd096215c4b6ec6a31a03",
+    "lines": 7
+  },
+  {
+    "path": ".github/pull_request_template.md",
+    "bytes": 340,
+    "sha256": "a8ff6cb1bd58246ae523be23e257fce1085b42bb6f6845f0d48333f2e86f0196",
+    "lines": 25
+  },
+  {
+    "path": ".github/workflows/freshness.yml",
+    "bytes": 568,
+    "sha256": "7797f51e95a99c6fa345c5a23fa83442dccc98a8224dd613def57dc0f17ffa94",
+    "lines": 26
+  },
+  {
+    "path": ".github/workflows/scorecard.yml",
+    "bytes": 743,
+    "sha256": "427f470ea2a6ae3d694bacec895280cc421efff47acc149b7d8d6f42535b5c0a",
+    "lines": 35
+  },
+  {
+    "path": ".github/workflows/validate.yml",
+    "bytes": 456,
+    "sha256": "a47735af1f625ae4d3a76ce55e4f3635a73ac63844c434bc78d645092cc3104e",
+    "lines": 24
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 50,
+    "sha256": "53d4272b454f8ae45334fbba2cd7b54ade74ca935a9855497bd31792308634eb",
+    "lines": 7
+  },
+  {
+    "path": "CHANGELOG.md",
+    "bytes": 2533,
+    "sha256": "fddb54403078b5ec4a17ad629d21c807d8026157f4d096f5c5e1a3f37ceafa30",
+    "lines": 69
+  },
+  {
+    "path": "CHECKSUMS.txt",
+    "bytes": 312,
+    "sha256": "c1d626ff9a5e79fdf9fd54452e5e0b6488d57e5e8fabf642268e1097f0acb6bc",
+    "lines": 5
+  },
+  {
+    "path": "CLAUDE.md",
+    "bytes": 1771,
+    "sha256": "d529c0310863935e19a38d9f8f7a64ce2ca37124193ffb1b0e953761dae7e2b7",
+    "lines": 41
+  },
+  {
+    "path": "CODE_OF_CONDUCT.md",
+    "bytes": 425,
+    "sha256": "1d97fd6473db9eba646605dfd15de8c3a3a6bc97cc4e0c4196b44b0d5ec23ebf",
+    "lines": 12
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "bytes": 958,
+    "sha256": "d18785a5fb097436d7f2262ceb2c93d464201d2863af84c79ffd6f356547673e",
+    "lines": 35
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 593,
+    "sha256": "fae3f86cbc28d1b74b89e18d77e47796ca7243713a6c0183302d6ac91ced3449",
+    "lines": 15
+  },
+  {
+    "path": "PROJECT_NAME",
+    "bytes": 36,
+    "sha256": "fa1ce1c1fe25f9a71cdd12699b8e9a673f05434632ceec7dba7c2270d4d9687f",
+    "lines": 2
+  },
+  {
+    "path": "README.md",
+    "bytes": 3461,
+    "sha256": "2cb39332d3c65b3e511b6f89088e2b3a93fd49d5eaf6c8093ef500dfc55897bf",
+    "lines": 119
+  },
+  {
+    "path": "REPOSITORY_MAP.md",
+    "bytes": 695,
+    "sha256": "a996df24b86bfdb1ae5de65870a22d1846b1e9bd742922154b05f4902578fa7e",
+    "lines": 43
+  },
+  {
+    "path": "ROADMAP.md",
+    "bytes": 674,
+    "sha256": "83cd4ec28bc594d4ab891b8cd1e1894051091f448ba0ee8028a45f5620ee3c1a",
+    "lines": 26
+  },
+  {
+    "path": "SECURITY.md",
+    "bytes": 730,
+    "sha256": "488657148ae0804581fae98d9dbf2abd6afd7e0d504c11a6d9cf247c5133475c",
+    "lines": 25
+  },
+  {
+    "path": "SUPPORT.md",
+    "bytes": 348,
+    "sha256": "95e8c0b7ebfb4a20a2ff3ac8a6106ddbdb7ec1beefe040fd87a0b88d2e8d43c6",
+    "lines": 14
+  },
+  {
+    "path": "VERSION",
+    "bytes": 6,
+    "sha256": "54ef76332b31df830699e9d4138396885ab72bae260a034a81ff02bf32d8e90a",
+    "lines": 2
+  },
+  {
+    "path": "docs/PHASES.md",
+    "bytes": 1406,
+    "sha256": "a827e6ee4c89f617881a5a1dff8702131e745c625413e3a0203471b0ed90784f",
+    "lines": 50
+  },
+  {
+    "path": "docs/PHASE_2.md",
+    "bytes": 1222,
+    "sha256": "6e8e4da20329e9c65e71e9777fdf0cb970d71469ee3c9636c16f48ef3936e9b6",
+    "lines": 43
+  },
+  {
+    "path": "docs/PHASE_3.md",
+    "bytes": 1107,
+    "sha256": "dcdd92cdcbe465dea22397f1fa6631050a45a0468edf52f315754653da2468c7",
+    "lines": 31
+  },
+  {
+    "path": "docs/PHASE_4.md",
+    "bytes": 1314,
+    "sha256": "3135a6b197464895f0e3b81da62de1326aac6081989e57a8ef99e777b9bc5636",
+    "lines": 46
+  },
+  {
+    "path": "docs/PHASE_5.md",
+    "bytes": 1196,
+    "sha256": "b799b309052fc123ba64ded271e33bc5f87b6ad6c4ed60ccff0e6fe3eebb9ae1",
+    "lines": 57
+  },
+  {
+    "path": "docs/PHASE_5_SCAFFOLD_README.md",
+    "bytes": 432,
+    "sha256": "5ddfec67a8681cd4028be60e5bd893f0d685f913504e89c6c4fc44c3b583f80c",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/PLATFORM_ARCHITECTURE.md",
+    "bytes": 1281,
+    "sha256": "c1e79ff285b5d0a5ec8e50e3c0f32ef6e4b7a35b76db1af129ca358cdd38dfa3",
+    "lines": 48
+  },
+  {
+    "path": "docs/contributing/KNOWLEDGE_ASSET_GUIDE.md",
+    "bytes": 566,
+    "sha256": "0ca8a30ada27e9e2b69fa5dff9f8f28abcddd37afea54bb08671ac7b9dc82367",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/ai/README.md",
+    "bytes": 156,
+    "sha256": "318983c220f3af6aaacaf4fecca9be5d42e7c6f94ecce1eff471f737b8772693",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/ai/official-sources.md",
+    "bytes": 156,
+    "sha256": "318983c220f3af6aaacaf4fecca9be5d42e7c6f94ecce1eff471f737b8772693",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/ai/update-engine.md",
+    "bytes": 156,
+    "sha256": "318983c220f3af6aaacaf4fecca9be5d42e7c6f94ecce1eff471f737b8772693",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/architecture/README.md",
+    "bytes": 166,
+    "sha256": "5a0597e496ff88fe7f398a79a3558de452709c9f795a3245775e8699c5fa7fb9",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/architecture/patterns/BULKHEAD_AND_CIRCUIT_BREAKER.md",
+    "bytes": 462,
+    "sha256": "a84c5ac9a63c7eb9e96ef58ba250318f4db222bc881af49768aaa8ccca4aae6d",
+    "lines": 17
+  },
+  {
+    "path": "knowledge/architecture/patterns/CELL_BASED_ARCHITECTURE.md",
+    "bytes": 731,
+    "sha256": "d247acc1da2fedd8d9930187a486d6e3775972c7f9276f824ab521ba8fe3fc2e",
+    "lines": 29
+  },
+  {
+    "path": "knowledge/architecture/patterns/README.md",
+    "bytes": 162,
+    "sha256": "9664d15bf9457bc17c2e0c28e0ebf623bae41787c57f2496b728870d448aaf02",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/architecture/reference-architectures/README.md",
+    "bytes": 177,
+    "sha256": "c5d2f290d177df74aff3e7b1780ffc90311c506d125076432003e8a1304b679f",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/architecture/tradeoffs/README.md",
+    "bytes": 163,
+    "sha256": "abcf89862dc6ce147d2b65633c5147cf1ded2b9a02a1b94cd0596c358b1d2184",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/best-practices/README.md",
+    "bytes": 168,
+    "sha256": "15ed7215a2b95f2382350f7df5183799247e7f72429b2ebc9721995fa3f38664",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/certifications/README.md",
+    "bytes": 168,
+    "sha256": "97aad775c5b019249317277e87610ccce5dcdded7e1cb3edd6ee26c6a124956e",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/decision-frameworks/CLOUD_PROVIDER_SELECTION.md",
+    "bytes": 646,
+    "sha256": "ff886ad470bef60ebdbec315ac69d558db4d0f0cccdccc9820fd65cb29c2663d",
+    "lines": 21
+  },
+  {
+    "path": "knowledge/decision-frameworks/CONTAINER_PLATFORM_SELECTION.md",
+    "bytes": 1165,
+    "sha256": "621aa1920dcefd265cb9d2438b91f2b12ebd54fe6d88aa7fbc7b394f1b132ae3",
+    "lines": 37
+  },
+  {
+    "path": "knowledge/decision-frameworks/README.md",
+    "bytes": 173,
+    "sha256": "055bc80ad7e4fd10b8a9945e747cd604407fffdbbde9b8c597673d4af389ec24",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/design-patterns/README.md",
+    "bytes": 169,
+    "sha256": "ff0472757c164aa3a4dfa6f8d0bb210ae5192f7cea23330683a5cf85dc7b74fe",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/engine/CONFLICT_RESOLUTION.md",
+    "bytes": 424,
+    "sha256": "426bce2e74c951aa8835e7a4cf6b72de1365a1b136806c16e31fedb9ef807fbb",
+    "lines": 12
+  },
+  {
+    "path": "knowledge/engine/CONTEXT_ASSEMBLY.md",
+    "bytes": 696,
+    "sha256": "7ed29b62709efb968459ba4ba3e9375c49337b68d252df62520c4c2f1d913d36",
+    "lines": 26
+  },
+  {
+    "path": "knowledge/engine/KNOWLEDGE_ROUTER.md",
+    "bytes": 1332,
+    "sha256": "e4cb35e82d04e341710c40d22471d525647d1472747e0b54fadb282b669570e7",
+    "lines": 56
+  },
+  {
+    "path": "knowledge/enterprise/README.md",
+    "bytes": 164,
+    "sha256": "e3bcb457a24985b2dc49979118ad9c100961942f53b87b74ad7498caca2165ef",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/governance/REVIEW_POLICY.md",
+    "bytes": 609,
+    "sha256": "8c3485cd18eac96d81bd5a056598fd0d43c3cafa3a3a70531a64652cd5d17229",
+    "lines": 19
+  },
+  {
+    "path": "knowledge/indexes/DOMAIN_INDEX.md",
+    "bytes": 1579,
+    "sha256": "8e669c610819ce316bd0bfca57a675a9f6556377e58bbe9469afb11ef9060f26",
+    "lines": 22
+  },
+  {
+    "path": "knowledge/interview/README.md",
+    "bytes": 163,
+    "sha256": "2bbaba195c1076d078cc71a493a79af9589955c4adfafc37fd1362ebd5bd9aed",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/labs/README.md",
+    "bytes": 158,
+    "sha256": "e4b7ea84cf7bceadf1089e70823b92135dea25e97f1d3429cbbb5735b4f9591e",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/migration/README.md",
+    "bytes": 163,
+    "sha256": "c7e72b2b69e4553b95bea5ed7e6503190d4ec1b83d7209a3e1518f71de04941b",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/migration/guides/MIGRATION_STANDARD.md",
+    "bytes": 581,
+    "sha256": "3ad7a0bdb10d35e557f5bd7f19460449c435533afb89e265b0ff5b2cfd221aa2",
+    "lines": 23
+  },
+  {
+    "path": "knowledge/playbooks/README.md",
+    "bytes": 163,
+    "sha256": "1ded145fa6722345d623d39758104d1af4a602ddfcf77ae45f58a7cc96a9095f",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/playbooks/cross-domain/change-failure-rollback.md",
+    "bytes": 537,
+    "sha256": "c47f9a08bb222d9b6cdbf6ae3f9b85243b7d04c126ae37146a40b3b81d42071b",
+    "lines": 12
+  },
+  {
+    "path": "knowledge/playbooks/cross-domain/credential-exposure.md",
+    "bytes": 525,
+    "sha256": "f5c033c59f9b6f1f108fdf4826dc5fb994a9a810bdc31414ddb35490c228e8c4",
+    "lines": 11
+  },
+  {
+    "path": "knowledge/playbooks/cross-domain/major-incident-management.md",
+    "bytes": 1020,
+    "sha256": "d67d0e5e85e820f11be4b789a0f768ba38d213db56eebaf3c527a1ab94e582e6",
+    "lines": 37
+  },
+  {
+    "path": "knowledge/production-incidents/README.md",
+    "bytes": 174,
+    "sha256": "aa1d40e560f3ccc00f6a1f6bcb46f0fe336f5125ff38be2adcd56b6e9da550ff",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/production-incidents/cloud/cloud-cost-spike.md",
+    "bytes": 1936,
+    "sha256": "29a815c25f7b984381edecfe012224ed7ccedbcfba5b86651416a3ec5baea690",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/cloud/cloud-iam-access-denied.md",
+    "bytes": 1760,
+    "sha256": "07b54ec7a6f48bacc3c5e6bc05e6db654af4c9fdc2ef7464ab08915786e74f32",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/containers/container-crash-loop.md",
+    "bytes": 1763,
+    "sha256": "2a0323e6dde08bbf76cc2c4c6762e9a286ec718c19221788009f09d8777c08ac",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/devops/pipeline-runner-compromise.md",
+    "bytes": 1905,
+    "sha256": "14ba511c206748b277047ab24995247ad9bb4d84b827a762607e3a1ca74caa28",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/kubernetes/pod-pending.md",
+    "bytes": 1728,
+    "sha256": "cbbcb90b0e179b852af64432abe599482db148bc46e7f921d14448ceb6302b8d",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/kubernetes/service-unreachable.md",
+    "bytes": 1863,
+    "sha256": "ad6e176d1247030daa55bf331945f8c57b3f1c41f94aef17d9ce628c63a0e203",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/linux/linux-oom-memory-pressure.md",
+    "bytes": 1800,
+    "sha256": "81e93c7eea7dc3685e53656024f9995a688a76adb498e2671e08a7866f4a1607",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/linux/linux-service-start-failure.md",
+    "bytes": 1896,
+    "sha256": "17c892c7a06a2659eb57f249cd7bd81879fcc9848bf9afbe7f78c61b5622580a",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/microsoft/entra-conditional-access-block.md",
+    "bytes": 1885,
+    "sha256": "5b3eefb86810362192a3334a6595cfa194460e4b41bf084f30c5e9aae5dc536f",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/microsoft/exchange-online-mail-flow-failure.md",
+    "bytes": 1962,
+    "sha256": "3be5eeaa0fef019e9bd289ea96e10e52b68f2f12557b82e06688dd29497934a1",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/networking/dns-resolution-failure.md",
+    "bytes": 1873,
+    "sha256": "5a8a0baf44ef417698018a5cb2f87c85070730e2a6a6337db10b4cac31473e31",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/networking/mtu-black-hole.md",
+    "bytes": 1739,
+    "sha256": "e8623d2e71c9eac4be8736066409bb957429d437a97eb4b2371f7fcf6506786c",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/observability/telemetry-gap.md",
+    "bytes": 1761,
+    "sha256": "8bc98bb6622039fdc6e777a35f8c159bbe4b950856891906d4eac084bcc0d663",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/security/compromised-account.md",
+    "bytes": 1937,
+    "sha256": "764abf34f1e8cdb649ec3dcbdb53523738b86cc608a065997c34bd6235e3f496",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/production-incidents/virtualization/vm-power-on-failure.md",
+    "bytes": 1836,
+    "sha256": "94788f36ee8ae4bc5decdf821f0d7f94ab23f0612e8d55acc9343a52163b627f",
+    "lines": 60
+  },
+  {
+    "path": "knowledge/schemas/knowledge-asset-template.md",
+    "bytes": 635,
+    "sha256": "1d4acc5b50c56642da4391786b1496d0c1dd54764a448006474520d5e924e7c2",
+    "lines": 44
+  },
+  {
+    "path": "knowledge/troubleshooting/README.md",
+    "bytes": 169,
+    "sha256": "bcb962d54ad84489115b610374153d277d26e53f1660caa9094b0c04b7ba56e6",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/troubleshooting/decision-trees/README.md",
+    "bytes": 168,
+    "sha256": "559dd0bf54acb123cf1a83e8d17bb37483c18e027fa6e5ad2b41acebe4655ee0",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/troubleshooting/root-cause-library/README.md",
+    "bytes": 172,
+    "sha256": "6efda11841a2d9fe66a1201d7cfd460ff8f3dd2eb24d202dc668752fbe1f44ab",
+    "lines": 16
+  },
+  {
+    "path": "knowledge/workflows/KNOWLEDGE_CREATION_WORKFLOW.md",
+    "bytes": 440,
+    "sha256": "3fba07357b9051218565ec36d79b77eaa5af2bd13a281c42981e025e789749ce",
+    "lines": 13
+  },
+  {
+    "path": "modules/module-manifest.yaml",
+    "bytes": 2153,
+    "sha256": "5d7c0ff291d4cf2ba4acabb221cf16458d7d0311e2426b7505ff0c52f77c00c0",
+    "lines": 62
+  },
+  {
+    "path": "quality/QUALITY_STANDARD.md",
+    "bytes": 782,
+    "sha256": "f636b29daf92134c44b10e427f833d779f9d8482658a47569c9402af12381141",
+    "lines": 24
+  },
+  {
+    "path": "quality/benchmarks/BENCHMARK_SUITE.md",
+    "bytes": 824,
+    "sha256": "d646c21c3c6bc2e046d148af2a033b1c544f4d58436d08964f3174a40adbbd5e",
+    "lines": 32
+  },
+  {
+    "path": "quality/rules/CONTENT_RULES.yaml",
+    "bytes": 537,
+    "sha256": "db12d5d3296790ca34d648007072de812d6a57f21635db655b0abfbf17665ab6",
+    "lines": 28
+  },
+  {
+    "path": "quality/schemas/knowledge-asset.schema.json",
+    "bytes": 1505,
+    "sha256": "f21448c130db4aac421083182687468479ff60c1be2c087496ed544ead3a88dd",
+    "lines": 85
+  },
+  {
+    "path": "reasoning/README.md",
+    "bytes": 891,
+    "sha256": "562d6232c39dd3cd421eb9d958a22f52ca1f3be1e843d904a064c4f709485c7a",
+    "lines": 35
+  },
+  {
+    "path": "reasoning/engines/ARCHITECTURE_ENGINE.md",
+    "bytes": 903,
+    "sha256": "84dc65a69f878e0275f7c8eda78c82d1dc6fb76a412626f05226fec87e2a7653",
+    "lines": 29
+  },
+  {
+    "path": "reasoning/engines/COST_ENGINE.md",
+    "bytes": 506,
+    "sha256": "b40b5c80526d89c447e59fff30f7c18e902e84a017f4886074710de9c997fed4",
+    "lines": 11
+  },
+  {
+    "path": "reasoning/engines/DECISION_ENGINE.md",
+    "bytes": 739,
+    "sha256": "c9b66ac8415d145036b76fedacf0fb75962ad326e687c62f478e8daac084136f",
+    "lines": 28
+  },
+  {
+    "path": "reasoning/engines/MIGRATION_ENGINE.md",
+    "bytes": 593,
+    "sha256": "f5fab6786d67cadc61c5ec5a30d66932360030358af318a1b3d488e010eda65a",
+    "lines": 15
+  },
+  {
+    "path": "reasoning/engines/PROBLEM_DECOMPOSITION.md",
+    "bytes": 528,
+    "sha256": "9f686313fc7f0fbd12f406a246b1bcb73a25f010db00000da4f43912542df147",
+    "lines": 13
+  },
+  {
+    "path": "reasoning/engines/ROOT_CAUSE_ENGINE.md",
+    "bytes": 788,
+    "sha256": "6fc8b13fa85c8c62aadaa180d776e27e1248e9aafbba5cf8bac3f250b59debf9",
+    "lines": 25
+  },
+  {
+    "path": "reasoning/engines/SECURITY_ENGINE.md",
+    "bytes": 472,
+    "sha256": "8f21adc5f0ede7901916b51459e5f85d11302ae3d05d20e9947e9ad55d3a87b8",
+    "lines": 18
+  },
+  {
+    "path": "reasoning/engines/TEACHING_ENGINE.md",
+    "bytes": 476,
+    "sha256": "afb4eba10dbc4916508aa8650dc22f25ffbc8303ac3cc04588d1eee6a25bfafc",
+    "lines": 22
+  },
+  {
+    "path": "reasoning/engines/TRADEOFF_ENGINE.md",
+    "bytes": 396,
+    "sha256": "f8ee64e281c62420a25a01ac7bff83caee14cdbbd66e01085f079966b2e1cf32",
+    "lines": 17
+  },
+  {
+    "path": "reasoning/engines/VALIDATION_ENGINE.md",
+    "bytes": 521,
+    "sha256": "a0ff03db1c8ecbb5c48a3c2043625b04c01a2b576dca0af59c29bbbd9306ea55",
+    "lines": 13
+  },
+  {
+    "path": "reasoning/policies/CONFIDENCE_POLICY.md",
+    "bytes": 498,
+    "sha256": "f9988beef3a25acc8151a8794cbc446639bf15d9bd81708686f4e1bc9187c043",
+    "lines": 18
+  },
+  {
+    "path": "reasoning/policies/EVIDENCE_POLICY.md",
+    "bytes": 710,
+    "sha256": "8e23f47ea6a6a84b56a78407376b16d89511066d5db8a68390cbc28eba40ad3b",
+    "lines": 22
+  },
+  {
+    "path": "reasoning/routing/DOMAIN_GRAPH.md",
+    "bytes": 974,
+    "sha256": "5f9f6e1e5ba54c2b7d1992ef8c793753b1b987c2cd3a0089bbb974e4830e7092",
+    "lines": 37
+  },
+  {
+    "path": "reasoning/routing/INTENT_CLASSIFIER.md",
+    "bytes": 865,
+    "sha256": "34fa500f8353b132836c742c580c46f5063c06a30b422944abfca459128c0e5b",
+    "lines": 18
+  },
+  {
+    "path": "scripts/build_inventory.py",
+    "bytes": 687,
+    "sha256": "458c1a1c7e75ff598cefb9420259c0327660ac1ae74fbaa8bba0e55e9e1e1102",
+    "lines": 22
+  },
+  {
+    "path": "scripts/check_freshness.py",
+    "bytes": 1060,
+    "sha256": "27e372285bd6c8ad5e6832948661c21288e13d5b3301f514375b2b4d136bd384",
+    "lines": 31
+  },
+  {
+    "path": "scripts/validate_repository.py",
+    "bytes": 3211,
+    "sha256": "9264cf10fdda53354e50231fcfe23457c8a8252a30f813a62d5c766675657417",
+    "lines": 89
+  },
+  {
+    "path": "tests/test_repository.py",
+    "bytes": 813,
+    "sha256": "172b5fa153c0cfee2a4aa43c2e24784fffbbfdb06c94d228a1b348c1544dada1",
+    "lines": 25
+  }
+]
