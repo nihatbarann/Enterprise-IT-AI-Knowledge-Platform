@@ -19,7 +19,7 @@ jobs:
           python-version: "3.12"
       - name: Generate freshness report
         run: python scripts/check_freshness.py | tee freshness-report.txt
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: knowledge-freshness-report
           path: freshness-report.txt
